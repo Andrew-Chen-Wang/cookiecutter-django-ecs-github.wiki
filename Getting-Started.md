@@ -25,6 +25,7 @@ There are certain configuration steps that need to be taken in order to deploy i
 I have made several additions and removals in certain files which I will list here. I mostly used the default cookiecutter-django files, but the following files have some extra things that most be dealt with. The list of files I've changed:
 
 ```
+- Dockerfile # ECR only works with one Dockerfile. No docker-compose.
 - .travis.yml  # Deploy only if status is green. 
 - .github/workflows/aws.yml
 - config/settings/production.py
