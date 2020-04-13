@@ -15,6 +15,7 @@ There are certain configuration steps that need to be taken in order to deploy i
     - I would want to get a free domain from no-ip, per usual, but I'm not entirely sure how to using AWS load balancers. Instead, I'm purchasing a domain at the cheapest price. Try to use a random domain name; those usually are the cheapest, e.g. asdfasd.de.
     - Tip: when registering your domain, instead of having the default `.com - $12`, select `.de - $9`. I've seen an $8 domain before. Most are typically $12.
     - Do not purchase from anywhere else. Registering in Route 53 is a. more convenient for tying in with the rest of the service and b. transferring a domain will take awhile since you still need to tie in your AWS services.
+2. Create a new GitHub token for read access to a repository and add it to your repository's settings/secrets with the key GITHUB_TOKEN
 2. Create a new IAM credential under a group with the following.
     - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/codedeploy_IAM_role.html
 
