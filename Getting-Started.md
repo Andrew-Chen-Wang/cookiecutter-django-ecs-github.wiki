@@ -2,7 +2,7 @@
 
 Created by: [Andrew Chen Wang](https://github.com/Andrew-Chen-Wang/)
 
-This repo was created on 13 Apr 2020 with the intent to have a somewhat complete methodology for deploying a cookiecutter-django project to AWS ECS with a Blue/Green deployment using an Application Load Balancer.
+This repo was created on 13 Apr 2020 with the intent to have a somewhat complete methodology for deploying a cookiecutter-django project to AWS ECS with a Blue/Green deployment using a Network Load Balancer.
 
 Assuming you've got an AWS _root_ account already, let's begin.
 
@@ -15,7 +15,7 @@ There are certain configuration steps that need to be taken in order to deploy i
     - I would want to get a free domain from no-ip, per usual, but I'm not entirely sure how to using AWS load balancers. Instead, I'm purchasing a domain at the cheapest price. Try to use a random domain name; those usually are the cheapest, e.g. asdfasd.de.
     - Tip: when registering your domain, instead of having the default `.com - $12`, select `.de - $9`. I've seen an $8 domain before. Most are typically $12.
     - Do not purchase from anywhere else. Registering in Route 53 is a. more convenient for tying in with the rest of the service and b. transferring a domain will take awhile since you still need to tie in your AWS services.
-2. Group a new IAM credential.
+2. Create a new IAM credential under a group with the following.
     - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/codedeploy_IAM_role.html
 
 ---
@@ -24,6 +24,7 @@ There are certain configuration steps that need to be taken in order to deploy i
 I have made several additions and removals in certain files which I will list here. I mostly used the default cookiecutter-django files, but the following files have some extra things that most be dealt with. The list of files I've changed:
 
 ```
+- .travis.yml  # Deploy only if status is green. 
 - .github/workflows/aws.yml
 - config/settings/production.py
 - compose/production/traefik/traefik.yml
