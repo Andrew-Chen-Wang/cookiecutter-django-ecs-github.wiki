@@ -2,7 +2,7 @@
 
 Created by: [Andrew Chen Wang](https://github.com/Andrew-Chen-Wang/)
 
-This repo was created on 13 Apr 2020 with the intent to have a somewhat complete methodology for deploying a cookiecutter-django project to AWS ECS with a Blue/Green deployment using a Network Load Balancer.
+This repo was created on 13 Apr 2020 with the intent to have a somewhat complete methodology for deploying a cookiecutter-django project to AWS ECS with a Blue/Green deployment using an Application Load Balancer ([for Blue/Green deployment](https://aws.amazon.com/blogs/devops/use-aws-codedeploy-to-implement-blue-green-deployments-for-aws-fargate-and-amazon-ecs/)).
 
 Assuming you've got an AWS _root_ account already, let's begin.
 
